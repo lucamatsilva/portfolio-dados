@@ -1,0 +1,19 @@
+# Funções SQL
+- SHOW TABLES = listar tabelas
+- DESCRIBE = ver colunas
+- SELECT = escolher colunas
+- DISTINCT = sem repetir
+- FROM = qual tabela
+- WHERE = filtro
+- AND = dois filtros
+- LIKE 'S%' = começa com S
+- COUNT(*) = contar
+- SUM = somar
+- AVG = média
+- MAX/MIN = maior/menor
+- GROUP BY = agrupar
+- JOIN = juntar tabelas
+- ON = ids iguais
+- ORDER BY = ordenar
+- DESC = inversa
+- LIMIT = cortar
